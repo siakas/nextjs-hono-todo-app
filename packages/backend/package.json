@@ -15,17 +15,17 @@
   "dependencies": {
     "@hono/node-server": "^1.8.2",
     "@prisma/client": "^5.10.2",
-    "hono": "^4.0.0",
-    "dotenv": "^16.4.1"
+    "dotenv": "^16.4.1",
+    "hono": "^4.13.28"
   },
   "devDependencies": {
     "@types/node": "^20.11.17",
-    "prisma": "^5.10.2",
-    "tsx": "^4.7.0",
-    "typescript": "^5.3.3",
-    "eslint": "^8.56.0",
     "@typescript-eslint/eslint-plugin": "^6.21.0",
     "@typescript-eslint/parser": "^6.21.0",
-    "prettier": "^3.2.4"
+    "eslint": "^8.56.0",
+    "prettier": "^3.2.4",
+    "prisma": "^5.10.2",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
   }
 }
